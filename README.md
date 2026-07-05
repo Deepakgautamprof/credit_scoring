@@ -148,5 +148,3 @@ Task 1 – Credit Scoring Model
 Deepak Gautam
 
 B.Tech (Information Technology)
-
-CodeAlpha Machine Learning Intern
